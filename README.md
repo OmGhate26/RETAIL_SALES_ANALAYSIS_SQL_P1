@@ -129,7 +129,7 @@ Create the `sql_project_p1` database and the `retail_sales` table.
 ## Author
 
 **Your Name**
-- GitHub: [@yOmGhate26](https://github.com/OmGhate26)
+- GitHub: [@OmGhate26](https://github.com/OmGhate26)
 - LinkedIn: www.linkedin.com/in/om-ghate2003
 
 ---
