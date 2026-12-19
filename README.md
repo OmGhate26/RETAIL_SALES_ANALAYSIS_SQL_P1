@@ -130,7 +130,7 @@ Create the `sql_project_p1` database and the `retail_sales` table.
 
 **Your Name**
 - GitHub: [@yOmGhate26](https://github.com/OmGhate26)
-- LinkedIn: [your-profile](https://www.linkedin.com/in/om-ghate2003)
+- LinkedIn: www.linkedin.com/in/om-ghate2003
 
 ---
 
